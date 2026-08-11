@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900"
+     preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="h-base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c1c1c"/>
+      <stop offset=".55" stop-color="#0d0d0d"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <radialGradient id="h-glow" cx=".78" cy=".16" r=".55">
+      <stop offset="0" stop-color="#c6a664" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#c6a664" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="h-glow2" cx=".08" cy=".92" r=".5">
+      <stop offset="0" stop-color="#c6a664" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#c6a664" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="h-arch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2cd9c" stop-opacity=".7"/>
+      <stop offset=".65" stop-color="#c6a664" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#c6a664" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="h-weave" width="16" height="16" patternUnits="userSpaceOnUse"
+             patternTransform="rotate(45)">
+      <path d="M0 0V16" stroke="#f7f1e6" stroke-opacity=".05" stroke-width="1"/>
+      <path d="M8 0V16" stroke="#c6a664" stroke-opacity=".035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#h-base)"/>
+  <rect width="1600" height="900" fill="url(#h-weave)"/>
+  <g fill="none" stroke="url(#h-arch)" stroke-width="1.6">
+      <path opacity="0.55" d="M60 900 V491 C60 346 147 299 210 240 C273 299 360 346 360 491 V900"/>
+      <path opacity="0.3" d="M105 900 V590 C105 480 166 445 210 400 C254 445 315 480 315 590 V900"/>
+      <path opacity="0.3" d="M515 900 V565 C515 446 588 409 640 360 C692 409 765 446 765 565 V900"/>
+      <path opacity="0.65" d="M950 900 V416 C950 245 1054 190 1130 120 C1206 190 1310 245 1310 416 V900"/>
+      <path opacity="0.35" d="M1005 900 V534 C1005 404 1078 363 1130 310 C1182 363 1255 404 1255 534 V900"/>
+      <path opacity="0.28" d="M1360 900 V609 C1360 505 1424 472 1470 430 C1516 472 1580 505 1580 609 V900"/>
+  </g>
+  <rect width="1600" height="900" fill="url(#h-glow)"/>
+  <rect width="1600" height="900" fill="url(#h-glow2)"/>
+</svg>
