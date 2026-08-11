@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500"
+     preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="s3-base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c1c1c"/>
+      <stop offset="1" stop-color="#060606"/>
+    </linearGradient>
+    <radialGradient id="s3-glow" cx=".5" cy=".2" r=".6">
+      <stop offset="0" stop-color="#c6a664" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#c6a664" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="s3-weave" width="14" height="14" patternUnits="userSpaceOnUse"
+             patternTransform="rotate(45)">
+      <path d="M0 0V14" stroke="#f7f1e6" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#s3-base)"/>
+  <rect width="800" height="500" fill="url(#s3-weave)"/>
+  <rect width="800" height="500" fill="url(#s3-glow)"/>
+
+  <g stroke="#f7f1e6" stroke-opacity=".07" stroke-width="1">
+    <path d="M0 130H800M0 250H800M0 370H800"/>
+    <path d="M160 0V500M320 0V500M480 0V500M640 0V500"/>
+  </g>
+  <path fill="none" stroke="#e2cd9c" stroke-opacity=".85" stroke-width="3"
+        stroke-dasharray="14 12" stroke-linecap="round"
+        d="M120 386 C250 150 470 470 686 148"/>
+  <path fill="none" stroke="#c6a664" stroke-opacity=".25" stroke-width="1.6"
+        d="M120 386 C250 150 470 470 686 148"/>
+  <g fill="#c6a664">
+    <circle cx="120" cy="386" r="11"/>
+    <circle cx="686" cy="148" r="11"/>
+  </g>
+  <g fill="none" stroke="#c6a664" stroke-opacity=".45" stroke-width="1.6">
+    <circle cx="120" cy="386" r="24"/>
+    <circle cx="686" cy="148" r="24"/>
+    <circle cx="686" cy="148" r="38"/>
+  </g>
+</svg>
